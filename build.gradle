@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.virtualfoot261.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.virtualfoot261.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
